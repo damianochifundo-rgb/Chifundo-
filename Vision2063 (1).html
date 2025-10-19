@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision 2063 | Innovate Malawi</title>
+    <style>
+        /* Same base styles as index.html */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        a {
+            text-decoration: none;
+            color: #0066cc;
+        }
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            height: 50px;
+            margin-right: 15px;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: white;
+            font-weight: 500;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        nav ul li a:hover, nav ul li.active a {
+            background-color: #2E8B57;
+        }
+        main {
+            padding: 2rem;
+            min-height: 80vh;
+            background-color: white;
+            margin: 1rem;
+            border-radius: 8px;
+        }
+        .page-header {
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #2E8B57;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 2rem 0;
+        }
+        .content-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            border: 1px solid #ddd;
+        }
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .content-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+        .content-card .card-body {
+            padding: 1rem;
+        }
+        .content-card h3 {
+            margin-bottom: 0.5rem;
+            color: #2E8B57;
+        }
+        .view-btn {
+            display: inline-block;
+            margin-top: 0.5rem;
+            background: #2E8B57;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+        }
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+        .social-links {
+            margin-top: 1rem;
+        }
+        .social-links a {
+            color: white;
+            margin: 0 10px;
+        }
+        .vision-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .vision-pillar {
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-top: 4px solid #2E8B57;
+        }
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 1rem;
+            }
+            nav ul {
+                margin-top: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            nav ul li {
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.jpg"/>
+            <h1>Innovate Malawi</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="innovations.html">Innovations</a></li>
+                <li><a href="sponsors.html">Sponsors</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li class="active"><a href="vision2063.html">Vision2063</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Malawi Vision 2063 Alignment</h1>
+            <p>How youth innovation contributes to national development goals</p>
+        </section>
+
+        <section>
+            <h2>About Malawi Vision 2063</h2>
+            <p>Malawi Vision 2063 is the country's long-term development strategy aiming to transform Malawi into a wealthy and self-reliant industrialized "upper-middle-income" country by the year 2063. The vision is built on three key pillars:</p>
+            
+            <div class="vision-grid" style="margin: 2rem 0;">
+                <div class="vision-pillar">
+                    <h3>Agricultural Productivity and Commercialization</h3>
+                    <p>Transforming agriculture from subsistence to productive and commercial orientation</p>
+                </div>
+                <div class="vision-pillar">
+                    <h3>Industrialization</h3>
+                    <p>Developing a competitive manufacturing sector and value addition</p>
+                </div>
+                <div class="vision-pillar">
+                    <h3>Urbanization</h3>
+                    <p>Developing sustainable cities and urban centers as growth points</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>How Innovate Malawi Contributes</h2>
+            <p>Our platform directly supports several enablers of Vision 2063:</p>
+            
+            <div class="content-grid" style="margin: 1.5rem 0;">
+                <div class="content-card">
+                    <div class="card-body">
+                        <h3>Youth Empowerment</h3>
+                        <p>Providing tools and opportunities for young Malawians to drive change</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <div class="card-body">
+                        <h3>Technology & Innovation</h3>
+                        <p>Fostering homegrown solutions to local challenges</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <div class="card-body">
+                        <h3>Private Sector Development</h3>
+                        <p>Connecting innovators with business opportunities</p>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <div class="card-body">
+                        <h3>Mindset Change</h3>
+                        <p>Promoting a culture of innovation and self-reliance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: 2rem;">
+            <h2>Success Stories</h2>
+            <p>Read how youth innovations are already contributing to Vision 2063 goals:</p>
+            
+            <div class="content-grid" style="margin: 1.5rem 0;">
+                <div class="content-card">
+                     <img src="brick.JPG"/>
+                    <div class="card-body">
+                        <h3>From Local Solution to National Impact</h3>
+                        <p>Alinafe Velemu is addressing Malawi’s plastic waste crisis by transforming discarded plastics into durable bricks and stylish baskets.</p>
+                        <a href="#" class="view-btn">Read Story</a>
+                    </div>
+                </div>
+                <div class="content-card">
+                     <img src="robotic.JPG"/>
+                        <h3>Breaking Barriers in Tech</h3>
+                        <p>The women-led startup bridging Malawi's digital divide</p>
+                        <a href="#" class="view-btn">Read Story</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Innovate Malawi. All rights reserved.</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=61564863906999">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+</body>
+</html>
